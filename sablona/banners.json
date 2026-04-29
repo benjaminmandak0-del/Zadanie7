@@ -1,0 +1,19 @@
+{
+  "bannery": [
+    {
+      "obrazok": "img/banner1.jpg",
+      "nadpis": "Prvý nadpis",
+      "url": "https://google.com"
+    },
+    {
+      "obrazok": "img/banner2.jpg",
+      "nadpis": "Druhý nadpis",
+      "url": "https://youtube.com"
+    },
+    {
+      "obrazok": "img/banner3.jpg",
+      "nadpis": "Tretí nadpis",
+      "url": "https://github.com"
+    }
+  ]
+}
